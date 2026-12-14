@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.12"
+  version: "0.2.13"
 
 package:
   name: thrift-ls
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/joyme123/thrift-ls/archive/v${{ version }}.tar.gz
-  sha256: e32d0c8b8bae241e8a829d88da156124ee5dad12aacfb55a462e868eec07bec0
+  sha256: 71e5000d8edac2c5ca777b58bc3f4fd364f8f4d02816f134e1f290d3036f41e2
 
 build:
   number: 0
